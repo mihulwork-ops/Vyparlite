@@ -22,7 +22,10 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
 
       - name: Prepare www folder with index.html
         run: |
@@ -41,6 +44,7 @@ jobs:
           npm install --no-audit --no-fund @capacitor/core @capacitor/cli @capacitor/android
           npx cap init "VyaparLite" "com.mihulwork.vyaparlite" --web-dir=www
           npx cap add android
+          npx cap sync android
 
       - name: Build Debug APK
         run: |
