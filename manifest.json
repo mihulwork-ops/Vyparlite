@@ -1,0 +1,11 @@
+{
+  "name": "VyaparLite",
+  "short_name": "VyaparLite",
+  "description": "Billing, udhaar ledger and stock for small shops",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
